@@ -1,0 +1,1 @@
+The main application efie-2d requires few external library to work (and compile).
