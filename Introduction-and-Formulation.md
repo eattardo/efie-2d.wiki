@@ -7,6 +7,7 @@ Consider a cross-section of inhomogeneous body in the xy-plane. Assume only the 
 ## Formulation
 The EFIE can be written as follow:
 ![](https://github.com/eattardo/efie-2d/blob/master/wiki_images/efie.PNG)
+
 where Einc is the v-th incident field and E is the total field. In the previous integral equation, the **Green's function** of the freespace in 2D is:
 
 ![](https://github.com/eattardo/efie-2d/blob/master/wiki_images/green_fun.PNG)
