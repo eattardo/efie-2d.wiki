@@ -17,7 +17,7 @@ and the **contrast function** is defined as:
 
 Finally, the integral equation is discretized with pulse basis function and tested with [Dirac](https://en.wikipedia.org/wiki/Dirac_delta_function) basis functions.
 
-https://github.com/eattardo/efie-2d/blob/master/wiki_images/discr_procedure.PNG
+![](https://github.com/eattardo/efie-2d/blob/master/wiki_images/discr_procedure.PNG)
 
 See [Richmond's paper](https://ieeexplore.ieee.org/document/1138427) for more details.
 
