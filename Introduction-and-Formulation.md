@@ -5,5 +5,11 @@ This page serves to document the theory and details of the 2D numerical solver u
 ![Cross-Section of body](https://github.com/eattardo/efie-2d/blob/master/wiki_images/body_tm.PNG)
 
 ## Formulation
+The EFIE can be written as follow:
+![](https://github.com/eattardo/efie-2d/blob/master/wiki_images/efie.PNG)
+where Einc is the v-th incident field and E is the total field. In the previous integral equation, the **Green's function** of the freespace in 2D is:
+![](https://github.com/eattardo/efie-2d/blob/master/wiki_images/green_fun.PNG)
+and the **contrast function** is defined as:
+![](https://github.com/eattardo/efie-2d/blob/master/wiki_images/chi.PNG)
 
 
