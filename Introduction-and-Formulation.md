@@ -23,7 +23,7 @@ Finally, the integral equation is discretized with pulse basis function and test
 See [Richmond's paper](https://ieeexplore.ieee.org/document/1138427) for more details.
 
 ## Results
-As an example, a cylinder with radius equal to the wavelength / (2*pi) is considered. The following picture depicts the results while comparing the numerical solution with the analytical one:
+As an example, a cylinder with radius equal to the wavelength / (2*pi) is considered. The incident field is represented by a plane wave with direction phi=0. The cylinder has a  relative permittivity equal to 3 (and conductivity 0). The following picture depicts the results for the total electric field while comparing the numerical solution with the analytical one:
 ![](https://github.com/eattardo/efie-2d/blob/master/wiki_images/results.PNG)
 
 where the example is taken from [Peterson's book](https://www.wiley.com/WileyCDA/WileyTitle/productCd-0780311221,miniSiteCd-IEEE2.html)
