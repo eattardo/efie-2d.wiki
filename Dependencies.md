@@ -1,4 +1,4 @@
-The main application efie-2d requires few external library to work (and compile).
+The main application efie-2d requires few external libraries to work (and compile).
 
 * **JASON for Modern C++:** a JASON C++ header only library available at https://github.com/nlohmann/json.
 * **Armadillo:** A C++ library for linear algebra and scientific computing http://arma.sourceforge.net/
