@@ -1,0 +1,1 @@
+To cite this work please refer to Elia A. Attardo, "Computational Methods for Microwave Imaging. Biomedical Applications", 2011, Ph.D. Dissertation.
